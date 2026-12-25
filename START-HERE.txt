@@ -1,0 +1,45 @@
+ASHES OF OLYMPUS, V0.11
+
+Start:     AshesOfOlympus.exe in this folder. Nothing has to be installed.
+Continue:  your progress is kept in AshesOfOlympus\Saved\SaveGames. To take it along from an
+           older version, copy the file Ashes.sav from there into the same folder here.
+
+Windows may say that it protected your PC, because the game is not signed. "More info" and then
+"Run anyway" starts it.
+
+You need:  Windows 10 or 11 (64 bit), a graphics card with DirectX 12, and 3 GB of disk space.
+           The game has only been measured on a Radeon RX 9070 XT with an i5-14600K. On weaker
+           cards choose a lower quality under Options, Graphics.
+
+This is an early version. It holds the island, the drowned temple, the unbroken hour, and the
+first two gods, Hermes and Ares.
+
+
+CONTROLS (PlayStation / Xbox / keyboard and mouse)
+
+Move                       left stick                     WASD, Shift to run
+Look                       right stick, slow push         mouse
+Dodge                      right stick, flick             left Ctrl
+Light, heavy attack        Square, Triangle / X, Y        left, right mouse button
+Grab, throw, finish        Circle / B                     F
+Guard, parry               L1 / LB                        Q
+Weapon specials            L1 or LB + the attack buttons  Q + left mouse, right mouse, F
+Next weapon                L1 + Cross / LB + A            Q + Space
+Magic                      R2 / RT                        R
+Relics                     L2 or LT + the four buttons    Z, X, C, V
+Wrath                      L3 + R3                        G
+Lock onto an enemy         L3 / LS                        middle mouse button
+Jump, twice, hold to glide Cross / A                      Space
+Open, swing                R1 / RB                        E
+Moves and upgrades         touchpad / Menu                Tab
+Pause and options          Options / View                 Esc
+
+The moves of every weapon stand in the game, in the character menu. Most buttons can be changed
+under Options, Buttons. An option turns blood and severed limbs off.
+
+
+Ashes of Olympus uses Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of
+Epic Games, Inc. in the United States of America and elsewhere. Unreal(R) Engine, Copyright
+1998 - 2026, Epic Games, Inc. All rights reserved.
+
+The game also contains free (CC0) models, textures and recordings. LICENSES.md lists them all.

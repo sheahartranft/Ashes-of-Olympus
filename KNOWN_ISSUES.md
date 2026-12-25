@@ -1,0 +1,24 @@
+# Known issues
+
+- Theron shows moods and opens his mouth to shout, but his lips do not form words when he speaks. His hair follows his head and jaw but does not sway.
+- Theron has one level of detail.
+- Fast moves can still push a knee or thigh through the kilt for a moment.
+- The game cannot start while a build or packaging is running. The launcher says so and stops.
+- The sound effects since V0.05.1 and Theron's voice are balanced by measurement. The author found the computed effects before them cheap; the new ones still need a person's ears.
+- After the PC shuts down without warning, check the project with `python Scripts\check_assets.py`: files that were being written can be broken. Restore them from Git.
+- A game that is stopped by force can hang in the graphics driver until the PC restarts. End playtests with `-AOOLimit=<seconds>` or a file `Saved\stop-playtest`. The test scripts report a game that does not close and leave it open.
+- Two playtests finished on 2026-12-24 but never closed, and kept the project's content files locked. Both had asked for a picture in their last frame, which is probably the cause. The bot now waits a second before it closes the game.
+- The author has played from the island into the unbroken hour (V0.10, 48 minutes: Talos, Asterion at the second try, the moon gate, the first two fights of the unbroken hour), and a new game on the island (V0.11, 14 minutes). The rest of the unbroken hour, Hermes, the camp and Ares have been played by a bot only.
+- Theron shouts, but he speaks no words. The scenes are text.
+- Asterion's face does not move, and his mane does not sway.
+- Hermes and Ares have been tried by a bot only. Their strength is a first guess.
+- No single run has played V0.10 from the beach to the ending. One run went from the beach into the garden of the unbroken hour and stopped at the old olive tree, where the bot missed a jump and could not find its way back around the trunk. Another went from the beginning of the unbroken hour to the ending. The two overlap.
+- In narrow corners a column or a wall can cover part of the picture for a moment while Talos fights, because the camera stands far back to show all of him.
+- At 1440p the slowest 1% of frames fall below 90 FPS in the temple. The battle before Hermes and the fight with him average 88 to 90 FPS, just below the goal, and single frames there take up to 0.2 seconds. At 4K the front court, the hall, the court fight and the minotaur run at 50 to 59 FPS on average, and so do three fights of the unbroken hour. That is below the goal of 60. See `PERFORMANCE.md`.
+- Brazier flames are an animated card. They have embers but no smoke.
+- Rain also falls under the front roof, and drops do not splash on Theron or on walls.
+- FSR is not integrated. The project uses Unreal's own temporal upscaler.
+- The author felt the rumble in V0.09 with one spell only. In V0.10 it is longer and stronger, and the game no longer lets go of the PS5 controller when DS4Windows is running. Nobody has felt that version yet. The same goes for the resistance of the PS5 triggers.
+- Walking, the D-pad, the sticks and the menu buttons cannot be changed.
+- Enemies cannot swim. They stop at the water, and he can catch his breath there.
+- Relic, magic, finisher and grab strengths are first guesses. A bot has played with them, a person has not.

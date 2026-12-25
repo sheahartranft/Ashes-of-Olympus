@@ -1,0 +1,39 @@
+# Ashes of Olympus
+
+![Theron before the drowned temple](pictures/temple.jpg)
+
+A third-person action game in a Greece that has lost its gods. The seas have risen, the sun is gone, and the dead wander. Theron
+helped to bring it about. Now the gods of another, untouched time step through a tear in the sky to end his.
+
+This page holds the playable builds. **Download the newest one under [Releases](../../releases)**, unpack the zip and start
+`AshesOfOlympus.exe`. Nothing has to be installed.
+
+| | |
+| --- | --- |
+| ![Theron on ash wings](pictures/glide.jpg) | ![The duel with Hermes](pictures/hermes.jpg) |
+| ![The ring of iron men](pictures/ares.jpg) | ![The unbroken hour](pictures/garden.jpg) |
+
+## What is in it
+
+- An open island with villages, tombs, a theatre, a lighthouse and four seals that open the bridge to the drowned temple
+- Four weapons with their own moves, four spells, relics, parries, finishers on the ground and in the air
+- Talos, the bronze giant; Asterion, the bull of the temple; Hermes, Herald of Olympus; Ares, Breaker of Cities
+- The same places in two times: drowned and dark, and golden before the end
+- PlayStation and Xbox controllers, or mouse and keyboard
+
+## What it needs
+
+Windows 10 or 11 (64 bit) and a graphics card with DirectX 12. It has only been measured on a Radeon RX 9070 XT with an
+i5-14600K, where most places run above 100 frames a second at 2560 x 1440 with the highest quality. Weaker cards need a lower
+quality, under Options, Graphics.
+
+It is an early version, made in milestones, and still being balanced. [CHANGELOG.md](CHANGELOG.md) says what is new, and
+[KNOWN_ISSUES.md](KNOWN_ISSUES.md) what is not right yet. The game shows blood and severed limbs; an option turns both off.
+
+## Legal
+
+Ashes of Olympus uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of
+America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+The free models, textures and recordings in the game are listed in [ASSET_LICENSES.md](ASSET_LICENSES.md). The game itself is not
+open source. It is an original work based on Greek myth and is not connected with any other game.
