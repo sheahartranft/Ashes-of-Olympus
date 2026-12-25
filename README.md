@@ -16,6 +16,7 @@ This page holds the playable builds. **Download the newest one under [Releases](
 ## What is in it
 
 - An open island with villages, tombs, a theatre, a lighthouse and four seals that open the bridge to the drowned temple
+- An opening at sea, and a story told by thirteen computer-made voices
 - Four weapons with their own moves, four spells, relics, parries, finishers on the ground and in the air
 - Talos, the bronze giant; Asterion, the bull of the temple; Hermes, Herald of Olympus; Ares, Breaker of Cities
 - The same places in two times: drowned and dark, and golden before the end

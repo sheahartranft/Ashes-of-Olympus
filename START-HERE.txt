@@ -1,4 +1,4 @@
-ASHES OF OLYMPUS, V0.11
+ASHES OF OLYMPUS, V0.12
 
 Start:     AshesOfOlympus.exe in this folder. Nothing has to be installed.
 Continue:  your progress is kept in AshesOfOlympus\Saved\SaveGames. To take it along from an

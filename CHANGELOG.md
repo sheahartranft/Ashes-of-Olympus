@@ -1,5 +1,27 @@
 # Changelog
 
+## V0.12 (2026-12-25)
+
+A new beginning, and a voice for everybody who speaks:
+
+- A new game opens at sea: the Halcyon, the last of forty ships, rows home through the storm with Theron and twenty men. They see the light of Halia. Then the wind stops and the sea begins to turn, and the ship slides down into the vortex. The men have tied their hands to the oars. At the bottom of the sea there is daylight. About eighty seconds, and the jump button skips it
+- Theron wakes on the shore of Halia, lying in the sand, and gets up
+- The story is new. Theron did not rebel for glory: he asked the gods for the sun, and killed them when they said no. In the second world he drowned young, on a calm day, and that is the whole difference between the two. His daughter Ione lit a lamp for him every night.
+- Theron's own house stands in Halia. Whoever reads the door post there sees his daughter's nine marks, hears what he never told anyone, and leaves a light behind
+- After the last fight one window is lit in the town below. It is hers
+- New lines for Ananke, Hermes, Ares, the shades of the island and the people of the unbroken hour
+- All 79 lines of the story are spoken, by thirteen voices, Asterion among them. Storm, sea and music step back while somebody speaks. "Voices" under Options, Sound sets how loud they are
+
+Refined:
+
+- Dust: a throw or a heavy blow no longer hides the fight behind a brown cloud. It is thinner, tears apart as it drifts, and gives way in front of the camera
+- Sparks stay sparks when the camera turns quickly. The motion blur used to smear them into orange squares
+- A fire bowl between the camera and Theron gives way, and its flame burns low, so that it no longer hides the fight
+- An enemy who is lifted or knocked into the air by a finishing move stays in the picture
+- Messages about a fight stand below Theron's feet instead of on him
+- Driftwood lies on the beaches instead of hanging a little above them, and Theron's skin is less blue at night
+- The entrances of Hermes and Ares are a few seconds longer, so that everybody can finish speaking. The jump button skips them as before
+
 ## V0.11 (2026-12-25)
 
 The second god:
