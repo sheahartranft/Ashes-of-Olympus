@@ -1,4 +1,4 @@
-ASHES OF OLYMPUS, V0.12
+ASHES OF OLYMPUS, V0.13
 
 Start:     AshesOfOlympus.exe in this folder. Nothing has to be installed.
 Continue:  your progress is kept in AshesOfOlympus\Saved\SaveGames. To take it along from an
@@ -12,7 +12,7 @@ You need:  Windows 10 or 11 (64 bit), a graphics card with DirectX 12, and 3 GB 
            cards choose a lower quality under Options, Graphics.
 
 This is an early version. It holds the island, the drowned temple, the unbroken hour, and the
-first two gods, Hermes and Ares.
+first three gods, Hermes, Ares and Poseidon.
 
 
 CONTROLS (PlayStation / Xbox / keyboard and mouse)

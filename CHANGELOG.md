@@ -1,5 +1,30 @@
 # Changelog
 
+## V0.13 (2026-12-25)
+
+The third god:
+
+- Where the camp of Ares ends, a stair goes down the cliff to the last quay. There the sea opens from one shore to the other, and the old road lies on its ground, between two walls of water with fish in them
+- The sea breathes: four times the walls close over the road and open again. Whoever stands under one of the old gates stays dry
+- Soldiers made of water rise out of the ground of the sea, three groups of them, and fall back into water when they are beaten
+- Poseidon, Who Holds the Sea, in three phases. Light blows only part him, so it takes heavy ones, or cold, which holds him together. He sends waves over the ground that Theron can jump, lets water shoot up where a ring glows, sinks into the ground and comes up behind Theron, and leaps out of the wall. After that leap his trident sticks in the ground, and he with it. In the second phase his horses of foam run from wall to wall. In the third he becomes the sea: a giant of water behind the ring, whose hand and face can be struck when they lie on the ground
+- His end belongs to Theron, and to his own trident. He holds the sea once more, for as long as he is dying. Then it falls in, and Theron has to run
+- The prize is his patience: magic flows back half again as fast
+- A new last scene on the far shore, for as long as the game is not finished
+- Three pieces of music for Poseidon, a voice for him, and ten sounds of the sea
+
+Refined:
+
+- The camera keeps a giant in the picture although only his hand can be struck
+- Splashes are made of drops and torn water
+
+Dialogue and voices, after those of V0.12 turned out hard to follow and to listen to:
+
+- Almost every spoken line is rewritten in plain words. It now says what happened, who is speaking and what is at stake
+- All 94 lines have new voices from a better program, without lowered pitch and heavy echo
+- Scenes last long enough for everybody to finish
+- The ghosts of the island fall silent when an entrance begins
+
 ## V0.12 (2026-12-25)
 
 A new beginning, and a voice for everybody who speaks:
