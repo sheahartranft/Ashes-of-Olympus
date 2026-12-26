@@ -1,27 +1,29 @@
 # Known issues
 
-- Theron shows moods and opens his mouth to shout, but his lips do not form words when he speaks. His hair follows his head and jaw but does not sway.
+- The lips of Theron, Athena and Poseidon follow how loud and how bright the voice is, not the single sounds. Hermes, Ares and Ananke speak without a visible mouth. Theron's beard follows his head and jaw but does not sway.
 - Theron has one level of detail.
 - Fast moves can still push a knee or thigh through the kilt for a moment.
 - The game cannot start while a build or packaging is running. The launcher says so and stops.
 - At 4K the picture stalls about eight times, for 0.15 to 0.25 s each, in the last seconds of the scene in which the sea parts and in the last scene of the game. Measured in the packaged V0.13 with the test bot, without a window. At 1440p the worst frame there takes 58 ms, and the fights at 4K have no stall (worst frame 21 ms). The cause is not found. The graphics card is not the limit (about 10 ms per frame) and 10 of 16 GB of its memory are used; the engine's driver thread (RHI thread) is blocked while memory grows by 20 to 130 MB. Switching off any one of these did not cure it: texture streaming, ray tracing, virtual shadow maps, Lumen, depth of field, volumetric fog, asynchronous compute; nor did a limit on Nanite streaming. With `-norhithread` the stalls shrink to about 0.1 s.
-- The spoken lines are made by a computer. A listening program understands all 94, but whether they sound natural and fit the person needs a human ear. The author found those of V0.12 terrible; V0.13 has new ones.
+- The spoken lines are made by a computer. A listening program understands all of them, but whether they sound natural and fit the person needs a human ear. The author found those of V0.12 terrible; V0.13 has new ones, and V0.14 has fifteen more. The language is English only.
+- In V0.13 the music of Poseidon's fight stops after one pass, about a minute. V0.14 marks it to repeat.
+- Athena has been tried by a bot only. It wins at the first try with four weapons in turn; how hard she is for a person who likes one weapon is a guess.
 - The sound effects since V0.05.1 and Theron's voice are balanced by measurement. The author found the computed effects before them cheap; the new ones still need a person's ears.
 - After the PC shuts down without warning, check the project with `python Scripts\check_assets.py`: files that were being written can be broken. Restore them from Git.
 - A game that is stopped by force can hang in the graphics driver until the PC restarts. End playtests with `-AOOLimit=<seconds>` or a file `Saved\stop-playtest`. The test scripts report a game that does not close and leave it open.
 - Two playtests finished on 2026-12-24 but never closed, and kept the project's content files locked. Both had asked for a picture in their last frame, which is probably the cause. The bot now waits a second before it closes the game.
 - The author has played from the island into the unbroken hour (V0.10, 48 minutes: Talos, Asterion at the second try, the moon gate, the first two fights of the unbroken hour), and a new game on the island (V0.11, 14 minutes). The rest of the unbroken hour, Hermes, the camp, Ares, the road under the sea and Poseidon have been played by a bot only.
-- The spoken lines are made by speech programs, not by actors. A listening program understands every line, alone and in the storm of the opening, but nobody has judged yet how they sound. The language is English only.
 - Nobody but a bot has seen the opening at sea. It plays once, at the start of a new game.
 - Asterion's face does not move, and his mane does not sway.
-- Hermes, Ares and Poseidon have been tried by a bot only. Their strength is a first guess.
+- Hermes, Ares, Poseidon and Athena have been tried by a bot only. Their strength is a first guess.
 - No single run has played V0.10 from the beach to the ending. One run went from the beach into the garden of the unbroken hour and stopped at the old olive tree, where the bot missed a jump and could not find its way back around the trunk. Another went from the beginning of the unbroken hour to the ending. The two overlap.
 - In narrow corners a column or a wall can cover part of the picture for a moment while Talos fights, because the camera stands far back to show all of him.
-- At 1440p the slowest 1% of frames fall below 90 FPS in the temple, in the battle before Hermes, against Hermes, in the camp of Ares and against Ares. The averages there are 96 to 123 FPS, above the goal of 90. Single frames in the unbroken hour take up to 0.16 seconds, mostly when Theron enters it. At 4K the front court, the hall, the court fight and the minotaur run at 50 to 59 FPS on average, and so do the fight with Ares (59) and two fights of the unbroken hour measured in V0.10. That is below the goal of 60.
+- At 1440p the slowest 1% of frames fall below 90 FPS in the temple, in the battle before Hermes, against Hermes, in the camp of Ares and against Ares. The averages there are 96 to 123 FPS, above the goal of 90. Single frames in the unbroken hour take up to 0.16 seconds, mostly when Theron enters it. At 4K the front court, the hall, the court fight and the minotaur run at 50 to 59 FPS on average, and so do the fight with Ares (59) and two fights of the unbroken hour measured in V0.10. That is below the goal of 60. See `PERFORMANCE.md`.
 - Brazier flames are an animated card. They have embers but no smoke.
 - Rain also falls under the front roof, and drops do not splash on Theron or on walls.
 - FSR is not integrated. The project uses Unreal's own temporal upscaler.
 - The author felt the rumble in V0.09 with one spell only. In V0.10 it is longer and stronger, and the game no longer lets go of the PS5 controller when DS4Windows is running. Nobody has felt that version yet. The same goes for the resistance of the PS5 triggers.
 - Walking, the D-pad, the sticks and the menu buttons cannot be changed.
 - Enemies cannot swim. They stop at the water, and he can catch his breath there.
-- Relic, magic, finisher and grab strengths are first guesses. A bot has played with them, a person has not.
+- Relic, magic, finisher and grab strengths are first guesses. The relics are new in V0.14, and nobody has held a controller with them yet. A bot has played with them, a person has not.
+- Last Harvest, the scythe's combo of four light blows and a heavy one, ends in two strikes. Against a single brute one of the two seems to miss in about half of all tries: 106 damage instead of 143. V0.13 does the same.

@@ -1,5 +1,36 @@
 # Changelog
 
+## V0.14 (2026-12-26)
+
+The fourth god:
+
+- The gate at the head of the stair on the far shore is open. Behind it lies the hill of Athena: a court full of people who turned to stone, a second court in which five bronze discs hand the evening sun on to a locked gate, and a round terrace above the sea, with a temple and her statue
+- Athena, Who Saw It Coming, in three phases. She learns: whoever uses one weapon or one spell too often finds it blocked, and gets a quick answer. The eyes on her shield show in which colour. In the second phase the Gorgon on the shield opens its eyes and turns Theron to stone, unless he stands behind a column or behind her. In the third she leaves the shield in the ground, takes the spear in both hands, and spans threads over the terrace that turn into light
+- Her end belongs to her own shield
+- The prize is her foresight: a parry gives magic back
+- A new last scene, and a voice for Helios
+- Three pieces of music for her, a voice for her, and the sounds of the shield, the stone and the threads
+- Fifteen new spoken lines
+
+The four relics are new. Theron now has them in his hands, and each has its own movement and its own sounds:
+
+- Bow of the Dead Sun: he draws it, and an arrow of light flies off. Held drawn, it gathers light, goes through everybody in its way and bursts where it ends
+- Gorgon Lantern: whoever its light falls on turns to stone, from the feet up, with shield and helmet. A heavy blow breaks them and hurts far more. Giants, winged ones and gods are only stunned
+- Horn of the Deep: he blows it, and a wave runs out from him on all sides and throws everyone back
+- Ferryman's Coin: he flips it and catches it. Half of the health comes at once, the other half little by little
+
+Repaired:
+
+- The music of Poseidon's fight was not marked to repeat, so it stopped after one pass in V0.13
+
+Refined:
+
+- Theron has a new voice, deeper and rougher
+- Athena forms her words, and so does Theron: his lips open, close and round with the sound of his voice. Poseidon blinks, and his beard moves with his chin
+- For a finishing move the camera swings to Theron's side, so that his back does not hide it, and comes back afterwards
+- Close pictures for the conversations with Poseidon and Ares, at the height of the eyes
+- The scene behind the camp of Ares shows the sun going down
+
 ## V0.13 (2026-12-25)
 
 The third god:
