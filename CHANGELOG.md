@@ -1,5 +1,36 @@
 # Changelog
 
+## V0.15 (2026-12-27)
+
+The characters are made anew from the ground up. The old ones began as shapes from code and stayed visibly so, however good their skin became. Now every person starts from a scanned human being out of MetaHuman, and every garment, plate and weapon is modelled in Blender as a thing of its own, with a thickness, an inside, rims, seams and wear:
+
+- Theron: a new face with a full facial rig, a body whose muscles come from an anatomical model, skin of grey stone with ash between the muscles, his crimson markings and the scar on his belly. His beard, brows and lashes are single hairs. Shoulder guard with a lion, bracers wound with chain, engraved belt, 24 leather panels over a skirt of simulated wool, greaves and sandals
+- Hermes: a young runner after the Apollo Belvedere, with his own face instead of a tin mask, a winged golden band in his hair, a short pleated tunic, a travelling cloak and winged boots
+- Poseidon: an old king of the sea after the bronze of Artemision, broad and scarred, with patches of fish scales on his skin, and with shells, coral and barnacles grown into his armour, and a wet mantle
+- Ares: black iron and bronze with a crested helmet, a mantle, and skulls on his weapons
+- Athena: a pleated dress in several layers, the aegis with its scales, a helmet pushed up on her forehead, spear and shield with the Gorgon
+- The Minotaur: a scanned bull's head on a heavy human body, fur made of single hairs, glowing cracks, and a double axe with bulls in relief
+- The soldiers of the sea: drowned men with grey-green skin, in bronze and iron that the sea has eaten, with barnacles on it. Line soldier, javelin thrower and brute each have armour of their own
+- The guards of the gods: living men in polished parade armour. A line soldier in gilded bronze with a red crest and cloak, a brute in black iron with a barred mask, a javelin thrower in linen armour
+- Talos: cast bronze plates with green patina over glowing slag, a furnace with a turning shutter in his chest, one golden vein from the neck to the nail in his heel, and a head after a real Greek bronze
+- The Ker: a pale woman under a torn hood, wound in grave cloth, with coins on her rope, claws, and wings of single crow feathers
+- Weapons: Emberfangs, Tidespear, Stormmaul, Gravereaper, the weapons of all gods, and those of the soldiers
+- Rain makes skin, cloth, armour and weapons wet
+- The feet of everybody rebuilt step, lunge and lie as their movements were made. The template's foot placement takes its goals from two helper bones that MetaHuman bodies lack, and had held their feet in one place; its rig now takes them from the feet themselves. Whoever flies or is dead is left alone by it
+- Two new checks in the test group Controls: the feet of Theron and of an enemy step while they move
+- Armour that flies off in a fight is the same armour that was worn before
+- Skirts, dresses and cloaks are simulated with Chaos Cloth, and look right without it too. They stay whole when a hit stops time, when somebody rolls and when the game hangs for a moment
+- Three new checks in the test group Fights: the cloth is drawn as it is solved, it goes on from where it was, and stopped time does not throw it
+- Everybody breathes, and joints keep their volume when they bend
+- Hermes forms his words now that he has a face, and the jaw of Ares moves under his helmet
+- Presets for ten fabrics, from light cotton to heavy tactical cloth
+- Settings, "Flowing air" (used at Ultra and Cinematic): the air around Theron is solved as a fluid on the graphics card, and it moves his clothes
+- Simpler versions of every body for a distance
+- A fifth quality level, Cinematic
+- Fixed: when the game stuttered in the middle of a wide swing, trident, hammer and scythe could miss an enemy right in front of Theron
+- Graphics memory: gods, soldiers and the Ker are loaded when Theron comes within 140 metres of their place and let go beyond 240 metres. Before, all of them stayed loaded for the whole game. The store for textures is 3 GB instead of 4. Ten seconds after a start at 2560x1440 the package held 12.9 GB; now it holds 8.4 GB. In its whole test at 1280x720 it takes 8.0 GB at most
+- The game data lies in four parts below 2 GB, so that it can be published.
+
 ## V0.14 (2026-12-26)
 
 The fourth god:

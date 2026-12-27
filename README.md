@@ -1,18 +1,19 @@
 # Ashes of Olympus
 
-![Theron before the drowned temple](pictures/temple.jpg)
+![A Ker comes down on Theron before the drowned temple](pictures/temple.jpg)
 
 A third-person action game in a Greece that has lost its gods. The seas have risen, the sun is gone, and the dead wander. Theron
 helped to bring it about. Now the gods of another, untouched time step through a tear in the sky to end his.
 
-This page holds the playable builds. **Download the newest one under [Releases](../../releases)**, unpack the zip and start
-`AshesOfOlympus.exe`. Nothing has to be installed.
+This page holds the playable builds. **Download the newest one under [Releases](../../releases)**. V0.15 comes in four zip files: unpack
+all four into the same folder, then start `AshesOfOlympus.exe`. Nothing has to be installed. V0.14 stays there as the version before.
 
 | | |
 | --- | --- |
 | ![Theron on ash wings](pictures/glide.jpg) | ![The duel with Hermes](pictures/hermes.jpg) |
 | ![The ring of iron men](pictures/ares.jpg) | ![The unbroken hour](pictures/garden.jpg) |
-| ![Poseidon as the sea itself](pictures/poseidon.jpg) | ![Athena and the shield that turns to stone](pictures/athena.jpg) |
+| ![Poseidon, who holds the sea](pictures/poseidon.jpg) | ![Athena and the shield that turns to stone](pictures/athena.jpg) |
+| ![Asterion, the bull of the temple](pictures/asterion.jpg) | ![Talos, the bronze giant](pictures/talos.jpg) |
 
 ## What is in it
 
@@ -26,9 +27,9 @@ This page holds the playable builds. **Download the newest one under [Releases](
 
 ## What it needs
 
-Windows 10 or 11 (64 bit) and a graphics card with DirectX 12. It has only been measured on a Radeon RX 9070 XT with an
-i5-14600K, where most places run above 100 frames a second at 2560 x 1440 with the highest quality. Weaker cards need a lower
-quality, under Options, Graphics.
+Windows 10 or 11 (64 bit) and a graphics card with DirectX 12. V0.14 has been measured on a Radeon RX 9070 XT with an
+i5-14600K, where most places run above 100 frames a second at 2560 x 1440 with the highest quality. V0.15 has much finer figures and
+has not been measured yet: expect less. Weaker cards need a lower quality, under Options, Graphics.
 
 It is an early version, made in milestones, and still being balanced. [CHANGELOG.md](CHANGELOG.md) says what is new, and
 [KNOWN_ISSUES.md](KNOWN_ISSUES.md) what is not right yet. The game shows blood and severed limbs; an option turns both off.

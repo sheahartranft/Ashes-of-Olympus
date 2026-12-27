@@ -1,4 +1,7 @@
-ASHES OF OLYMPUS, V0.13
+ASHES OF OLYMPUS, V0.15
+
+First:     the game comes in four zip files. Unpack all four into the same folder. When Windows asks
+           whether to merge the folders, say yes. With one of them missing the game does not start.
 
 Start:     AshesOfOlympus.exe in this folder. Nothing has to be installed.
 Continue:  your progress is kept in AshesOfOlympus\Saved\SaveGames. To take it along from an
@@ -7,12 +10,12 @@ Continue:  your progress is kept in AshesOfOlympus\Saved\SaveGames. To take it a
 Windows may say that it protected your PC, because the game is not signed. "More info" and then
 "Run anyway" starts it.
 
-You need:  Windows 10 or 11 (64 bit), a graphics card with DirectX 12, and 3 GB of disk space.
+You need:  Windows 10 or 11 (64 bit), a graphics card with DirectX 12, and 9 GB of disk space.
            The game has only been measured on a Radeon RX 9070 XT with an i5-14600K. On weaker
            cards choose a lower quality under Options, Graphics.
 
 This is an early version. It holds the island, the drowned temple, the unbroken hour, and the
-first three gods, Hermes, Ares and Poseidon.
+first four gods, Hermes, Ares, Poseidon and Athena.
 
 
 CONTROLS (PlayStation / Xbox / keyboard and mouse)
@@ -27,6 +30,7 @@ Weapon specials            L1 or LB + the attack buttons  Q + left mouse, right 
 Next weapon                L1 + Cross / LB + A            Q + Space
 Magic                      R2 / RT                        R
 Relics                     L2 or LT + the four buttons    Z, X, C, V
+   bow (hold it for a stronger arrow), lantern, horn, coin
 Wrath                      L3 + R3                        G
 Lock onto an enemy         L3 / LS                        middle mouse button
 Jump, twice, hold to glide Cross / A                      Space

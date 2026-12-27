@@ -1,20 +1,24 @@
 # Known issues
 
-- The lips of Theron, Athena and Poseidon follow how loud and how bright the voice is, not the single sounds. Hermes, Ares and Ananke speak without a visible mouth. Theron's beard follows his head and jaw but does not sway.
-- Theron has one level of detail.
-- Fast moves can still push a knee or thigh through the kilt for a moment.
-- The game cannot start while a build or packaging is running. The launcher says so and stops.
+- The lips of Theron, Hermes, Athena and Poseidon follow how loud and how bright the voice is, not the single sounds. So does the jaw of Ares under his helmet. Ananke is never seen. Theron's beard follows his head and jaw but does not sway.
+- The frame rate with the rebuilt characters (V0.15) has not been measured. They have several times the triangles and far larger textures than before, so it will be lower than in V0.14. The goal of 60 FPS at 1440p is open until somebody measures it.
+- V0.15 needs much graphics memory. In its whole test at 1280x720 and quality Ultra the package took 8.0 GB at most, and at 2560x1440 9.0 GB at most in a short visit to several places. On a card with 16 GB that fits beside other programs. On one with 8 GB it does not: choose a lower quality there. How much the lower levels need has not been measured. The fights with the gods at 1440p have not been measured either.
+- The finest relief of the skin is missing on most of the rebuilt figures of V0.15: pores, wrinkles, veins, raised scars and the lines between the muscles. It had been made for each of them, but the step that prepares the pictures for the game gave most of them a flat or a standard picture instead. Only the head of Hermes and the bodies of Poseidon and the Minotaur have their own. Found on 27 December 2026, after this version had been built; the next version repairs it.
+- When Theron comes near the place of a god or a fight, its people are loaded. On the way that can hold the picture up for a moment. How long, while walking, is not known yet.
+- Skirts and cloaks of Theron, the gods, Ker and the guards are Panel Cloth assets. The skirts of soldiers only follow their thighs, because there are many of them. Only Theron's clothes feel the solved air.
+- Hair and fur are single strands, with cards for the lower quality levels. The minotaur's fur has no cards yet.
+- The townspeople are still the old figures with simple faces. They do not blink.
+- Capes and skirts are separate cloths that do not feel each other. In a leap or a wide step the border of Athena's cape can come through the back of her dress, and that of Ares lies partly inside his skirt.
+- Fast moves can push a knee through a skirt for a moment, and in Theron's skirt a fold of wool or the edge of one panel sometimes lies on top of the leather beside it.
+- Theron's belt stands off a little while he glides.
 - At 4K the picture stalls about eight times, for 0.15 to 0.25 s each, in the last seconds of the scene in which the sea parts and in the last scene of the game. Measured in the packaged V0.13 with the test bot, without a window. At 1440p the worst frame there takes 58 ms, and the fights at 4K have no stall (worst frame 21 ms). The cause is not found. The graphics card is not the limit (about 10 ms per frame) and 10 of 16 GB of its memory are used; the engine's driver thread (RHI thread) is blocked while memory grows by 20 to 130 MB. Switching off any one of these did not cure it: texture streaming, ray tracing, virtual shadow maps, Lumen, depth of field, volumetric fog, asynchronous compute; nor did a limit on Nanite streaming. With `-norhithread` the stalls shrink to about 0.1 s.
 - The spoken lines are made by a computer. A listening program understands all of them, but whether they sound natural and fit the person needs a human ear. The author found those of V0.12 terrible; V0.13 has new ones, and V0.14 has fifteen more. The language is English only.
 - In V0.13 the music of Poseidon's fight stops after one pass, about a minute. V0.14 marks it to repeat.
 - Athena has been tried by a bot only. It wins at the first try with four weapons in turn; how hard she is for a person who likes one weapon is a guess.
 - The sound effects since V0.05.1 and Theron's voice are balanced by measurement. The author found the computed effects before them cheap; the new ones still need a person's ears.
-- After the PC shuts down without warning, check the project with `python Scripts\check_assets.py`: files that were being written can be broken. Restore them from Git.
-- A game that is stopped by force can hang in the graphics driver until the PC restarts. End playtests with `-AOOLimit=<seconds>` or a file `Saved\stop-playtest`. The test scripts report a game that does not close and leave it open.
-- Two playtests finished on 2026-12-24 but never closed, and kept the project's content files locked. Both had asked for a picture in their last frame, which is probably the cause. The bot now waits a second before it closes the game.
 - The author has played from the island into the unbroken hour (V0.10, 48 minutes: Talos, Asterion at the second try, the moon gate, the first two fights of the unbroken hour), and a new game on the island (V0.11, 14 minutes). The rest of the unbroken hour, Hermes, the camp, Ares, the road under the sea and Poseidon have been played by a bot only.
 - Nobody but a bot has seen the opening at sea. It plays once, at the start of a new game.
-- Asterion's face does not move, and his mane does not sway.
+- Asterion's face does not move, and neither does that of Talos, which is cast bronze.
 - Hermes, Ares, Poseidon and Athena have been tried by a bot only. Their strength is a first guess.
 - No single run has played V0.10 from the beach to the ending. One run went from the beach into the garden of the unbroken hour and stopped at the old olive tree, where the bot missed a jump and could not find its way back around the trunk. Another went from the beginning of the unbroken hour to the ending. The two overlap.
 - In narrow corners a column or a wall can cover part of the picture for a moment while Talos fights, because the camera stands far back to show all of him.
@@ -26,4 +30,3 @@
 - Walking, the D-pad, the sticks and the menu buttons cannot be changed.
 - Enemies cannot swim. They stop at the water, and he can catch his breath there.
 - Relic, magic, finisher and grab strengths are first guesses. The relics are new in V0.14, and nobody has held a controller with them yet. A bot has played with them, a person has not.
-- Last Harvest, the scythe's combo of four light blows and a heavy one, ends in two strikes. Against a single brute one of the two seems to miss in about half of all tries: 106 damage instead of 143. V0.13 does the same.
