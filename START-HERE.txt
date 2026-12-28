@@ -1,16 +1,19 @@
-ASHES OF OLYMPUS, V0.15
+ASHES OF OLYMPUS, V0.16.4
 
-First:     the game comes in four zip files. Unpack all four into the same folder. When Windows asks
+First:     the game comes in five zip files. Unpack all five into the same folder. When Windows asks
            whether to merge the folders, say yes. With one of them missing the game does not start.
 
 Start:     AshesOfOlympus.exe in this folder. Nothing has to be installed.
 Continue:  your progress is kept in AshesOfOlympus\Saved\SaveGames. To take it along from an
            older version, copy the file Ashes.sav from there into the same folder here.
 
+Chapters:  while the game is in development, the title screen lets you begin at 28 places. Chapters
+           have a saved game of their own.
+
 Windows may say that it protected your PC, because the game is not signed. "More info" and then
 "Run anyway" starts it.
 
-You need:  Windows 10 or 11 (64 bit), a graphics card with DirectX 12, and 9 GB of disk space.
+You need:  Windows 10 or 11 (64 bit), a graphics card with DirectX 12, and 10 GB of disk space.
            The game has only been measured on a Radeon RX 9070 XT with an i5-14600K. On weaker
            cards choose a lower quality under Options, Graphics.
 
